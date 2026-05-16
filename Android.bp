@@ -8,6 +8,7 @@ soong_namespace {
         "hardware/xiaomi",
         "hardware/voltage/interfaces/power-libperfmgr",
         "hardware/qcom-caf/common/libqti-perfd-client",
+        "hardware/dolby",
         "hardware/google/interfaces",
         "hardware/google/pixel/pixelstats",
         "hardware/google/pixel/power-libperfmgr",
