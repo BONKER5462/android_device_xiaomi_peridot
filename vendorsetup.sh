@@ -50,7 +50,7 @@ git clone -b master https://github.com/Poco-F6-resources/android_kernel_xiaomi_s
 # Dolby
 info "Cloning Lunaris Dolby"
 warn "Cleaning Old Dolby repo"
-git clone -b 16 https://github.com/Poco-F6-resources/hardware_dolby.git hardware/dolby || fatal "Dolby clone failed"
+git clone -b 16 git@github.com:Poco-F6-resources/LunaDolby.git packages/apps/LunarisDolby || fatal "Dolby clone failed"
 
 # BCR
 info "Cloning BCR"
