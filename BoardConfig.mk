@@ -298,3 +298,6 @@ include vendor/xiaomi/peridot/BoardConfigVendor.mk
 
 # MiuiCamera
 -include device/xiaomi/peridot-miuicamera/BoardConfig.mk
+
+# NotGameTurbo
+include packages/apps/NotGameTurbo/BoardConfig.mk
