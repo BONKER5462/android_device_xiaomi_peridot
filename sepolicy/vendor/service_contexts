@@ -18,3 +18,5 @@ vendor.xiaomi.hardware.mlipay.IMlipayService/default        u:object_r:hal_mlipa
 
 # Media
 android.hardware.media.c2.IComponentStore/vendor0_software         u:object_r:vendor_mediacodec_xiaomi_service:s0
+
+vendor.evo.duckrkp.IDuckRkp/default    u:object_r:hal_duck_rkp_service:s0
