@@ -13,6 +13,9 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
 # Bcr
 $(call inherit-product, vendor/bcr/bcr.mk)
 
+# GameBar Performance Overlay
+$(call inherit-product, packages/apps/GameBar/gamebar.mk)
+
 #Viper4Android
 $(call inherit-product, packages/apps/ViPER4AndroidFX/config.mk)
 
