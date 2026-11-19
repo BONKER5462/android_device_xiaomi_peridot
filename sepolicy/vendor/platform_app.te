@@ -29,6 +29,7 @@ binder_call(platform_app, hal_camera_default)
 allow platform_app vendor_hal_camerapostproc_xiaomi_hwservice:hwservice_manager find;
 binder_call(platform_app, vendor_hal_camerapostproc_xiaomi)
 
+get_prop(platform_app, bluetooth_finder_prop)
 get_prop(platform_app, vendor_audio_prop)
 get_prop(platform_app, vendor_camera_prop)
 get_prop(platform_app, vendor_fp_prop)
