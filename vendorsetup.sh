@@ -78,8 +78,8 @@ info "Cloning Miuicamera device"
 git clone -b 17 --depth 1 https://github.com/Poco-F6-resources/android_device_xiaomi_peridot-miuicamera.git device/xiaomi/peridot-miuicamera || fatal "Device miuicamera clone failed!"
 
 # Keys
-info "Cloning your keys inf-keys"
-git clone -b 16 git@github.com:ProjectInfinity-X/vendor_infinity-priv_keys.git vendor/infinity-priv/keys
+info "Cloning your keys los-keys"
+git clone -b los git@github.com:Krtonia/keys.git vendor/lineage-priv
 success "All resources cloned successfully!"
 
 # Viper4AFX
