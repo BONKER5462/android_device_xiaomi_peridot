@@ -8,16 +8,19 @@
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
-# Inherit some common PixelOS stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit some common VoltageOS stuff.
+$(call inherit-product, vendor/voltage/config/common_full_phone.mk)
 
 # Inherit from peridot device
 $(call inherit-product, device/xiaomi/peridot/device.mk)
 
-# Infinity Flags
-TARGET_SCREEN_WIDTH := 1080
+# VoltageOS Flags
+TARGET_BOOT_ANIMATION_RES := 1080
+EXTRA_UDFPS_ICONS := true
+TARGET_HAS_UDFPS := true
+TARGET_SUPPORTS_BLUR := true
 
-PRODUCT_NAME := lineage_peridot
+PRODUCT_NAME := voltage_peridot
 PRODUCT_DEVICE := peridot
 PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_BRAND := POCO
