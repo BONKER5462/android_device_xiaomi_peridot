@@ -646,67 +646,31 @@
     {
       "PowerHint": "INTERACTION",
       "Node": "CPULittleClusterMinFreq",
-      "Duration": 500,
-      "Value": "1708800"
+      "Duration": 400,
+      "Value": "1478400"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "CPUBigClusterMinFreq",
-      "Duration": 500,
-      "Value": "1708800"
+      "Duration": 400,
+      "Value": "1593600"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "CPUBigPlusClusterMinFreq",
-      "Duration": 500,
-      "Value": "1766400"
-    },
-    {
-      "PowerHint": "INTERACTION",
-      "Node": "UclampTAMin",
-      "Duration": 500,
-      "Value": "40"
+      "Duration": 400,
+      "Value": "1459200"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "UclampTALatency",
-      "Duration": 500,
+      "Duration": 400,
       "Value": "1"
     },
     {
       "PowerHint": "INTERACTION",
-      "Node": "SchedMinTaskUtilForBoost",
-      "Duration": 500,
-      "Value": "15"
-    },
-    {
-      "PowerHint": "INTERACTION",
-      "Node": "SchedMinTaskUtilForColoc",
-      "Duration": 500,
-      "Value": "15"
-    },
-    {
-      "PowerHint": "INTERACTION",
-      "Node": "SchedMinTaskUtilForUclamp",
-      "Duration": 500,
-      "Value": "20"
-    },
-    {
-      "PowerHint": "INTERACTION",
-      "Node": "WaltSchedUpmigrate",
-      "Duration": 500,
-      "Value": "65 85"
-    },
-    {
-      "PowerHint": "INTERACTION",
-      "Node": "WaltSchedDownmigrate",
-      "Duration": 500,
-      "Value": "55 75"
-    },
-    {
-      "PowerHint": "INTERACTION",
       "Node": "WaltBusyHystCpuNs",
-      "Duration": 500,
+      "Duration": 400,
       "Value": "2000000 2000000 2000000 1000000 1000000 1000000 1000000 0"
     },
     {
@@ -719,25 +683,13 @@
       "PowerHint": "INTERACTION",
       "Node": "CPUBWMinFreq",
       "Duration": 300,
-      "Value": "1555000"
+      "Value": "768000"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "L3MinFreq",
       "Duration": 300,
-      "Value": "1094400"
-    },
-    { 
-      "PowerHint": "INTERACTION",
-      "Node": "CoreCtlMinCoresPrime",
-      "Duration": 500,
-      "Value": "1"
-    },
-    { 
-      "PowerHint": "INTERACTION",
-      "Node": "CoreCtlPrimeNotPreferred",
-      "Duration": 500,
-      "Value": "0"
+      "Value": "518400"
     },
     { 
       "PowerHint": "EXPENSIVE_RENDERING",
