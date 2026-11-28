@@ -4,6 +4,6 @@
 //
 
 runtime_resource_overlay {
-    name: "LineageSDKOverlayPeridot",
-    product_specific: true,
+    name: "CustomSettingsOverlayPeridot",
+    system_ext_specific: true,
 }
