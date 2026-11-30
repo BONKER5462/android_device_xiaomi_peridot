@@ -63,3 +63,6 @@ remote_provisioning.hostname=remoteprovisioning.googleapis.com
 
 # Disable RescueParty due to high risk of data loss
 persist.sys.disable_rescue=true
+
+# maintainer
+ro.lunaris.maintainer=•Ᏸᴏ𝗻𝐤ԑ𝐫•ʷBͣᶰa
